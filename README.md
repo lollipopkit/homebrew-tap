@@ -1,38 +1,40 @@
 # LK's Homebrew Tap
 
-This is a custom Homebrew tap for various applications.
+Homebrew tap for [lollipopkit](https://github.com/lollipopkit) projects.
 
-## Installation
-
-First, add this tap to your Homebrew:
-
-```bash
+```sh
 brew tap lollipopkit/tap
 ```
 
-## Available Casks
+## Formulae
 
-### ServerBox
-A Flutter-based server monitoring application with SSH terminal, SFTP, and Docker management capabilities.
+### exedev-cli
 
-```bash
-brew install --cask serverbox
+```sh
+brew install lollipopkit/tap/exedev-cli
 ```
 
-## Applications
+Installs `exedev-ctl` and `exedev-k8s` from the prebuilt release archives of
+[exedev-cli](https://github.com/lollipopkit/exedev-cli). macOS and Linux, arm64 and amd64.
 
-- **ServerBox**: Cross-platform server monitoring tool with terminal and file management features
+## Casks
 
-## Usage
+### mfuse
 
-After installation, you can find the applications in your Applications folder or launch them directly:
-
-```bash
-# Launch ServerBox
-open -a ServerBox
+```sh
+brew install --cask lollipopkit/tap/mfuse
 ```
 
-## Issues
+[MFuse](https://github.com/lollipopkit/mfuse) mounts remote storage in Finder through
+File Provider. Requires macOS Sonoma or later.
 
-For issues with the applications themselves, please refer to their respective GitHub repositories.
-For issues with this tap, please open an issue in this repository.
+## Notes
+
+Both projects are below the notability threshold that `brew audit --cask --new` and
+homebrew-core enforce, so they live here rather than in the official repositories.
+
+ServerBox is no longer distributed from this tap. It is available from homebrew-cask:
+
+```sh
+brew install --cask server-box
+```
