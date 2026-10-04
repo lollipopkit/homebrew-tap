@@ -1,6 +1,6 @@
 cask "mfuse" do
-  version "1.0.15"
-  sha256 "ad5f3cc14d23d2fc3a352d2df442d2a4107b0b0c38571687a47d19774caf26dd"
+  version "1.0.28"
+  sha256 "cbfb37611d54fbec8bc3fe78f5a0983b4f4dfc1c80fdab197f3f1c5716072a6f"
 
   url "https://github.com/lollipopkit/mfuse/releases/download/v#{version}/MFuse-#{version}.dmg"
   name "MFuse"
